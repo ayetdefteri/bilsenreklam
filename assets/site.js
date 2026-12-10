@@ -3,7 +3,7 @@
 'use strict';
 
 /* Gerçek WhatsApp / telefon numarası ile değiştirin (ülke kodu ile, boşluksuz) */
-const TEL = '905000000000';
+const TEL = '905421518434';
 
 const SV=[
 ['Kutu harf tabela','Harf harf bükülür, yanaklanır, içine LED dizilir; ışıklı ya da ışıksız.',['Pleksi kutu harf','Alüminyum kutu harf','Krom paslanmaz harf','Gold / siyah krom','Satine paslanmaz','Fileli harf','Tava harf','Ters tava (arkadan ışık)','Pirinç harf','Dekota ve köpük harf']],
